@@ -7,7 +7,7 @@ public class Program {
 
     public static void main(String[] args) {
 
-        String path = "C:\\Users\\sinni\\OneDrive\\Documentos\\in.txt";
+        String path = "C:\\Users\\sinni\\OneDrive\\Documentos\\Java archives\\in.txt";
 
         try (BufferedReader br = new BufferedReader(new FileReader(path))) {
 
